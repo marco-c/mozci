@@ -1844,14 +1844,14 @@ widechars = ["wcwidth"]
 
 [[package]]
 name = "taskcluster"
-version = "113.2.0"
+version = "120.0.0"
 description = "Python client for Taskcluster"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "taskcluster-113.2.0-py3-none-any.whl", hash = "sha256:8707787a9d861023809dde7512dc1033b004cf8fe1094e7bd569dc94340c1ac0"},
-    {file = "taskcluster-113.2.0.tar.gz", hash = "sha256:eb388c7c67d678a82951884e8f423e79bde2e9abe081f8e7ede0f1d896a2f58c"},
+    {file = "taskcluster-120.0.0-py3-none-any.whl", hash = "sha256:7328aeaee6fa9d348b39ca7c861c09cfe2eeee8d75e195048e3493c432a2c111"},
+    {file = "taskcluster-120.0.0.tar.gz", hash = "sha256:85552e5eecda082afc23c806bd17556cf72d7e10e2373ae52d75fb28581c38d6"},
 ]
 
 [package.dependencies]
@@ -2307,4 +2307,4 @@ cache-s3 = ["boto3"]
 [metadata]
 lock-version = "2.1"
 python-versions = ">=3.10,<4"
-content-hash = "8191454dcec468c507d22f7b48ad12cea28d6c4f53ff981de96cef071474890c"
+content-hash = "71a117fe300ed85eab5c55b6b3a0e040306bf984f4a8c8f302561d7c7d7a69ac"
